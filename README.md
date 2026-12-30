@@ -19,6 +19,9 @@ or
 
 `link.sh`/`unlink.sh` は `scripts/` ディレクトリ内で実行する。
 
+- `link.sh` は、リンクを作る場所に実ファイルか実ディレクトリがあれば `<元の名前>.bak.<YYYYmmdd-HHMMSS>` へ退避してからリンクする
+- `unlink.sh` は、このリポジトリを指すシンボリックリンクだけを削除する
+
 ### Brewfile運用ルール
 
 - `brew bundle` は `dotfiles/Brewfile` に記載されたものを追加・更新するだけで、Brewfileにない既存パッケージは削除しない
